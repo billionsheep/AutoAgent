@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReplyResult",
+  "type": "object",
+  "required": ["message_id", "status"],
+  "properties": {
+    "message_id": {"type": "string"},
+    "status": {
+      "type": "string",
+      "enum": ["sent", "send_failed", "title_mismatch", "manual_skip", "duplicate_skip"]
+    },
+    "edge_id": {"type": "string"},
+    "detail": {"type": "string"}
+  }
+}

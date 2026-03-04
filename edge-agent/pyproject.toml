@@ -1,0 +1,15 @@
+[project]
+name = "edge-agent"
+version = "0.1.0"
+description = "Mac edge executor for WeChat-Embedded-Sales-2.1"
+requires-python = ">=3.9"
+dependencies = [
+  "httpx>=0.27.0",
+  "pydantic>=2.7.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

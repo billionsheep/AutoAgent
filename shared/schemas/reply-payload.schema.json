@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReplyPayload",
+  "type": "object",
+  "required": ["message_id", "should_send", "reply_text", "strategy"],
+  "properties": {
+    "message_id": {"type": "string"},
+    "should_send": {"type": "boolean"},
+    "reply_text": {"type": "string"},
+    "strategy": {"type": "string"}
+  }
+}

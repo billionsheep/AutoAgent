@@ -1,0 +1,14 @@
+[Unit]
+Description=WeChat Embedded Sales Telegram Bot
+After=network.target wechat-embedded-brain.service
+
+[Service]
+WorkingDirectory=/opt/wechat-embedded-sales/cloud-brain
+EnvironmentFile=/opt/wechat-embedded-sales/ops/env/cloud.env
+Environment=PYTHONPATH=/opt/wechat-embedded-sales/cloud-brain/src
+ExecStart=/usr/bin/env python3 -m cloud_brain.telegram_bot
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

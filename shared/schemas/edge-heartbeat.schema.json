@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EdgeHeartbeat",
+  "type": "object",
+  "required": ["edge_id", "timestamp_ms", "rss_mb", "queue_depth", "mode"],
+  "properties": {
+    "edge_id": {"type": "string"},
+    "timestamp_ms": {"type": "integer", "minimum": 0},
+    "rss_mb": {"type": "number", "minimum": 0},
+    "queue_depth": {"type": "integer", "minimum": 0},
+    "mode": {"type": "string", "enum": ["auto", "manual", "stopped"]}
+  }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.wechat.embedded.edge-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/env</string>
+    <string>python3</string>
+    <string>-m</string>
+    <string>edge_agent.main</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/moon/Desktop/AutoAgent/edge-agent</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PYTHONPATH</key>
+    <string>/Users/moon/Desktop/AutoAgent/edge-agent/src</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/moon/Desktop/AutoAgent/logs/edge-agent.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/moon/Desktop/AutoAgent/logs/edge-agent.err.log</string>
+</dict>
+</plist>

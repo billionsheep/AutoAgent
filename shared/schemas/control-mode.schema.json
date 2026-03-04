@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ControlMode",
+  "type": "object",
+  "required": ["mode", "updated_at_ms"],
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": ["auto", "manual", "stopped"]
+    },
+    "updated_at_ms": {"type": "integer", "minimum": 0},
+    "updated_by": {"type": "string"}
+  }
+}

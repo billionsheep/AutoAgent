@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ControlCommand",
+  "type": "object",
+  "required": ["command", "issued_by", "issued_at"],
+  "properties": {
+    "command": {
+      "type": "string",
+      "enum": ["status", "stop", "start", "manual", "push_price_sheet"]
+    },
+    "issued_by": {"type": "string"},
+    "issued_at": {"type": "integer", "minimum": 0},
+    "args": {"type": "object"}
+  }
+}

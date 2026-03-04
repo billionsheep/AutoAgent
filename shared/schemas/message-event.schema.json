@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MessageEvent",
+  "type": "object",
+  "required": [
+    "message_id",
+    "conversation_id",
+    "conversation_title",
+    "sender_id",
+    "text",
+    "timestamp_ms"
+  ],
+  "properties": {
+    "message_id": {"type": "string", "minLength": 6},
+    "conversation_id": {"type": "string"},
+    "conversation_title": {"type": "string"},
+    "sender_id": {"type": "string"},
+    "text": {"type": "string"},
+    "timestamp_ms": {"type": "integer", "minimum": 0}
+  }
+}
